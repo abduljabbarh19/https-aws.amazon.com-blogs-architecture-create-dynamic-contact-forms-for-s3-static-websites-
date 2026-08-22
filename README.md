@@ -1,0 +1,1 @@
+# https-aws.amazon.com-blogs-architecture-create-dynamic-contact-forms-for-s3-static-websites-
